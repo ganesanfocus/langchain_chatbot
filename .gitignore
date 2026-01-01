@@ -1,0 +1,7 @@
+venv
+venv/
+.env
+chroma_db/*
+docs/*
+docs
+chroma_db\*
